@@ -37,7 +37,7 @@ export const profile = {
   githubHandle: "@limon-hasan",
   resumePath:
     "https://drive.google.com/file/d/1q83XomNp-MeF13jwnVs083PJOQj2PIxX/view?usp=sharing",
-  resumeFileName: "Maksudul_Hasan_Limon_Resume.pdf",
+  resumeFileName: "Maksudul_Hasan_Limon_FullStack_AI_Resume.pdf",
   url: siteUrl,
 } as const
 
