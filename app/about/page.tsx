@@ -64,9 +64,8 @@ export default function AboutPage() {
             <span className="text-gradient">Systems person by habit.</span>
           </h1>
           <p className="pretty mt-5 max-w-xl text-[14.5px] leading-7 text-white/45">
-            I&apos;m Maksudul Hasan Limon, an undergraduate Computer Science and
-            Engineering (CSE) student at Northern University Bangladesh in
-            Dhaka. I build production-grade full-stack systems with Next.js,
+            I&apos;m Maksudul Hasan Limon, a Computer Science and Engineering
+            (CSE) graduate from Northern University Bangladesh in Dhaka. I build production-grade full-stack systems with Next.js,
             Node.js, and TypeScript, and solve algorithmic problems with 770+
             competitive programming solutions.
           </p>

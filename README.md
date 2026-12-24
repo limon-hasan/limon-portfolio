@@ -1,6 +1,6 @@
 # Maksudul Hasan Limon — Portfolio
 
-A production-shaped developer portfolio for **Maksudul Hasan Limon**, an undergraduate CSE student and full-stack developer. Built with the Next.js App Router, TypeScript, Tailwind CSS, Framer Motion, and Lucide.
+A production-shaped developer portfolio for **Maksudul Hasan Limon**, a CSE graduate and full-stack developer. Built with the Next.js App Router, TypeScript, Tailwind CSS, Framer Motion, and Lucide.
 
 The site pairs a dark, Linear/Vercel-inspired interface with detailed case studies for ten systems across web engineering and applied machine learning.
 

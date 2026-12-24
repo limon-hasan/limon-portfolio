@@ -48,7 +48,7 @@ export function OpenGraphArtwork() {
               Maksudul Hasan Limon
             </div>
             <div style={{ fontSize: "13px", color: "rgba(255,255,255,0.42)" }}>
-              CSE Student · Full-Stack Developer
+              CSE Graduate · Full-Stack Developer
             </div>
           </div>
         </div>

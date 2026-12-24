@@ -32,7 +32,7 @@ export function Hero() {
           <p className="mt-7 flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-[10px] tracking-[0.14em] text-white/30 uppercase">
             <span>{profile.name}</span>
             <span className="text-white/15">/</span>
-            <span>CSE Student</span>
+            <span>CSE Graduate</span>
             <span className="text-white/15">|</span>
             <span>Full-Stack Developer</span>
           </p>
@@ -49,9 +49,8 @@ export function Hero() {
           </h1>
 
           <p className="pretty mt-6 max-w-xl text-[15px] leading-7 text-white/46">
-            I&apos;m Maksudul Hasan Limon, an undergraduate Computer Science and
-            Engineering (CSE) student at Northern University Bangladesh in
-            Dhaka. I build production-grade full-stack systems with Next.js,
+            I&apos;m Maksudul Hasan Limon, a Computer Science and Engineering
+            (CSE) graduate from Northern University Bangladesh in Dhaka. I build production-grade full-stack systems with Next.js,
             Node.js, and TypeScript, and solve algorithmic problems with 770+
             competitive programming solutions.
           </p>

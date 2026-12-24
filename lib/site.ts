@@ -16,18 +16,18 @@ export const profile = {
   name: "Maksudul Hasan Limon",
   shortName: "Maksudul Limon",
   initials: "ML",
-  role: "Undergraduate CSE Student | Full-Stack & Problem Solving",
+  role: "CSE Graduate | Full-Stack & Problem Solving",
   kicker: "Full-stack systems · Problem solving",
   headline: "I build full-stack systems and solve hard problems.",
   intro:
-    "I'm Maksudul Hasan Limon, an undergraduate Computer Science and Engineering (CSE) student at Northern University Bangladesh in Dhaka. I build production-grade full-stack systems with Next.js, Node.js, and TypeScript, and solve algorithmic problems with 770+ competitive programming solutions.",
+    "I'm Maksudul Hasan Limon, a Computer Science and Engineering (CSE) graduate from Northern University Bangladesh in Dhaka. I build production-grade full-stack systems with Next.js, Node.js, and TypeScript, and solve algorithmic problems with 770+ competitive programming solutions.",
   location: "Dhaka, Bangladesh",
   availability: "Open to full-stack engineering roles",
   university: "Northern University Bangladesh",
   degree: "B.Sc. in Computer Science and Engineering",
-  semester: "11th semester (out of 12)",
+  semester: "CSE Graduate",
   cgpa: "3.86 / 4.00",
-  credits: "143+ credits completed",
+  credits: "Degree completed",
   college: "Dhaka College, Dhaka",
   emails: {
     primary: "maksudulhasanlimon@gmail.com",
@@ -116,7 +116,7 @@ export const stats: ProfileStat[] = [
   {
     value: "3.86",
     label: "CGPA / 4.00",
-    detail: "B.Sc. in CSE, 11th semester (out of 12)",
+    detail: "B.Sc. in CSE, Northern University Bangladesh",
   },
   {
     value: "143+",
@@ -159,7 +159,7 @@ export const principles: Principle[] = [
 
 export const timeline: TimelineEntry[] = [
   {
-    period: "Final year · 11th semester (out of 12)",
+    period: "Graduated · 2026",
     title: "B.Sc. in Computer Science and Engineering",
     institution: "Northern University Bangladesh",
     location: "Dhaka, Bangladesh",

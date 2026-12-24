@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next"
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Maksudul Hasan Limon — CSE Student | Full-Stack Developer",
+    name: "Maksudul Hasan Limon — CSE Graduate | Full-Stack Developer",
     short_name: "M. H. Limon",
     description:
       "Portfolio of Maksudul Hasan Limon: full-stack systems, competitive programming, and research.",

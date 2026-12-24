@@ -24,9 +24,9 @@ const geistMono = Geist_Mono({
   display: "swap",
 })
 
-const title = `${profile.name} — CSE Student | Full-Stack Developer`
+const title = `${profile.name} — CSE Graduate | Full-Stack Developer`
 const description =
-  "Portfolio of Maksudul Hasan Limon, an undergraduate CSE student and full-stack developer in Dhaka. Production-grade full-stack systems with Next.js, Node.js, and TypeScript, plus 770+ competitive programming solutions."
+  "Portfolio of Maksudul Hasan Limon, a CSE graduate and full-stack developer in Dhaka. Production-grade full-stack systems with Next.js, Node.js, and TypeScript, plus 770+ competitive programming solutions."
 
 export const metadata: Metadata = {
   metadataBase: new URL(profile.url),
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   keywords: [
     "Maksudul Hasan Limon",
     "full-stack developer",
-    "CSE student",
+    "CSE graduate",
     "competitive programming",
     "Next.js developer",
     "TypeScript",

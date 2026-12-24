@@ -277,12 +277,12 @@ export function BentoGrid() {
         <GlowCard className="h-full p-5">
           <span className="text-mono-label text-white/35">Currently</span>
           <h3 className="mt-2 text-lg font-medium tracking-tight text-white">
-            Final year, building in public
+            Fresh graduate, building in public
           </h3>
           <p className="pretty mt-2 text-[12.5px] leading-5 text-white/42">
-            Finishing a Computer Science and Engineering degree while shipping
-            full-stack products and running federated vision experiments.
-            Looking for a team that treats systems and interfaces as one craft.
+            Fresh Computer Science and Engineering graduate shipping full-stack
+            products and running federated vision experiments. Looking for a
+            team that treats systems and interfaces as one craft.
           </p>
 
           <div className="mt-4 space-y-2">
